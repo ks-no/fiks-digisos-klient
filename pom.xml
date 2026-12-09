@@ -27,7 +27,7 @@
     <maven.compiler.target>${java.version}</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-    <streaming-klient.version>3.2.6</streaming-klient.version>
+    <streaming-klient.version>3.2.7</streaming-klient.version>
     <guava.version>33.8.0-jre</guava.version>
     <jackson.version>2.23.0</jackson.version>
     <jetty-client.version>12.1.16</jetty-client.version>
